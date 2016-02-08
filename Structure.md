@@ -1,15 +1,21 @@
-# Directories structure
+# Application structure
+
+In this page we will describe structure of directory and used software architecture pattern MVC.
+
+## Directories structure
 
 Web application in Vajko framework is divided into several directories. Whole structure of root directory is:
 * **app** - contains all application logic.
 * **vendor** - here is directory for third-party libraries loaded with composer of putted in manually
 * **www** - only this directory is accessible from web. You put here all files required by client
-* **.htaccess** - this is not a directory... we know, but this little file makes redirect in server side for all request to __www__ direcotry
+* **.htaccess** - this is not a directory... we know, but this little file makes redirect in server side for all request to __www__ directory
+
+[Auto-loading](?#todo:booter) recursive loads PHP and JSON files located in **app** or **vendor** directory
 
 ## Why MVC pattern?
-Main reason for using architectural pattern is to keep code logically segmented and separated. Which naturally lead to creations of patterns, which only describe how this such parts communicates between each other. This separation is reasonable and synerecommendation to use in any bigger project
+Main reason for using architectural pattern is to keep code logically segmented and separated. Which naturally lead to creations of software architecture patterns. Those patterns describe how its parts/layers communicates between each other. This separation is reasonable and recommendated to use in any bigger project
 
-Because all bigger project are using some of this patterns. There are more of them like MVP, MVA, MVVM,... most of which are just modification of MVC pattern
+Because all bigger project are using some of this patterns. There are more of them like MVP, MVA, MVVM,... most of which are just modification of MVC pattern. For more information see [wiki page](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller).
 
 ## Why all this separating?
 Because you want to have your code nicely divided to logical parts in nice structured directories. **app** direcotry will separe all your app code from third-partys libraries, which are located in **vendor** directory (which is convection and its is needed by [Composer](https://getcomposer.org/))
