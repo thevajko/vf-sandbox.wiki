@@ -10,7 +10,14 @@ Web application in Vajko framework is divided into several directories. Whole st
 * **www** - only this directory is accessible from web. You put here all files required by client
 * **.htaccess** - this is not a directory... we know, but this little file makes redirect in server side for all request to __www__ directory
 
-[Auto-loading](?#todo:booter) recursive loads PHP and JSON files located in **app** or **vendor** directory
+Sandbox application contains in directory app contains:
+* **controls** - here store all controllers
+* **models** - here store all models
+* **views** - here store all views
+* **config.json** - this file contains page settings in JSON format.
+
+
+_But there is one thing you go to know:_ [auto-loading](http://todo:booter) recursive loads PHP and JSON files located in **app** or **vendor** directory. This means that this directories can contains any structure. It is only on you how this structure will be. 
 
 ## Why MVC pattern?
 Main reason for using architectural pattern is to keep code logically segmented and separated. Which naturally lead to creations of software architecture patterns. Those patterns describe how its parts/layers communicates between each other. This separation is reasonable and recommendated to use in any bigger project
