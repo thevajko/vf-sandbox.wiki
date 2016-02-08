@@ -1,5 +1,3 @@
-# Application structure
-
 In this page we will describe structure of directory and used software architecture pattern MVC.
 
 ## Directories structure
